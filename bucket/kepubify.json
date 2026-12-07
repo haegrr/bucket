@@ -1,12 +1,12 @@
 {
-    "version": "5.0.0",
+    "version": "5.1.0",
     "description": "Fast, standalone EPUB to Kobo EPUB conversion tool",
     "homepage": "https://pgaskin.net/kepubify/",
     "license": "MIT",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/pgaskin/kepubify/releases/download/v5.0.0/kepubify-windows-32bit.exe",
-            "hash": "8df1022c753423c1bab726eda567d96d0eae5c7dfece3c31b2f0817761b6b02b",
+            "url": "https://github.com/pgaskin/kepubify/releases/download/v5.1.0/kepubify-windows-32bit.exe",
+            "hash": "a58418540cfe39f6da0c2728717e042419d2f1278c18ee314a6437f31ebdb114",
             "bin": [
                 [
                     "kepubify-windows-32bit.exe",
@@ -15,8 +15,8 @@
             ]
         },
         "64bit": {
-            "url": "https://github.com/pgaskin/kepubify/releases/download/v5.0.0/kepubify-windows-64bit.exe",
-            "hash": "3b833ee3caceb42894cc7e44a132c29a416de180666b0e49ebf8bca42fe6995d",
+            "url": "https://github.com/pgaskin/kepubify/releases/download/v5.1.0/kepubify-windows-64bit.exe",
+            "hash": "59d059a0904cf9f6c983f012748897417e90089469aff962e51208101fc56489",
             "bin": [
                 [
                     "kepubify-windows-64bit.exe",
