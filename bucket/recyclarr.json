@@ -1,12 +1,12 @@
 {
-    "version": "9.0.0",
+    "version": "9.1.0",
     "description": "Automatically sync TRaSH guides to your Sonarr and Radarr instances",
     "homepage": "https://recyclarr.dev",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/recyclarr/recyclarr/releases/download/v9.0.0/recyclarr-win-x64.zip",
-            "hash": "cc6d693f2725b60f8d47d2f983cdd4d9ea90d63eb79962268c243b28e2b48f9c"
+            "url": "https://github.com/recyclarr/recyclarr/releases/download/v9.1.0/recyclarr-win-x64.zip",
+            "hash": "8f1fc01232c61a3ca640340237540669e2a4b943f5107074ca7f7e69e5963426"
         }
     },
     "bin": "recyclarr.exe",
