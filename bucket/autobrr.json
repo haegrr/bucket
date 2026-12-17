@@ -1,12 +1,12 @@
 {
-    "version": "1.92.0",
+    "version": "1.93.0",
     "description": "Automation for downloads",
     "homepage": "https://autobrr.com",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "hash": "cd675f6ddf1924f58d661cd8c21d0b24de3e1a5b9d8833c6877879df120e13b5",
-            "url": "https://github.com/autobrr/autobrr/releases/download/v1.92.0/autobrr_1.92.0_windows_x86_64.zip"
+            "hash": "c31adf39790d870c112b05d8e41d104a10d2e9e943f81673a6aacce8f800e96b",
+            "url": "https://github.com/autobrr/autobrr/releases/download/v1.93.0/autobrr_1.93.0_windows_x86_64.zip"
         }
     },
     "bin": [
