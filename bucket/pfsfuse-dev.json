@@ -1,10 +1,10 @@
 {
-    "version": "20260410083232",
+    "version": "20261223051412",
     "description": "PFS filesystems FUSE implementation",
     "homepage": "https://github.com/ps2homebrew/pfsshell",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/haegrr/bucket/releases/download/pfsfuse-dev-20260410083232/pfsfuse-win32.zip",
-    "hash": "93c8b198cc1624640c608a8bafb1ffd3cb1c94d883ca1bea2d293c4584caec31",
+    "url": "https://github.com/haegrr/bucket/releases/download/pfsfuse-dev-20261223051412/pfsfuse-win32.zip",
+    "hash": "05057f371f618d61d63fcec1319b28707d20e7efe68d0ca6765ec7761dec5eb1",
     "extract_dir": "pfsfuse-win32",
     "bin": "pfsfuse.exe",
     "checkver": {
