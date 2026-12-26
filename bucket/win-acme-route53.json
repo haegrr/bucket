@@ -1,27 +1,27 @@
 {
-    "version": "2.2.9.1701",
+    "version": "2.4.2",
     "description": "A Simple ACME Client",
     "homepage": "https://www.win-acme.com",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/win-acme/win-acme/releases/download/v2.2.9.1701/win-acme.v2.2.9.1701.x64.pluggable.zip",
-                "https://github.com/win-acme/win-acme/releases/download/v2.2.9.1701/plugin.validation.dns.route53.v2.2.9.1701.zip"
+                "https://github.com/win-acme/win-acme/releases/download/v2.4.2/win-acme.v2.4.2.2566.x64.pluggable.zip",
+                "https://github.com/win-acme/win-acme/releases/download/v2.4.2/plugin.validation.dns.route53.v2.4.2.2566.zip"
             ],
             "hash": [
-                "a2c874e9893a1d91e0329887f72c067dcc49800a49963fa7d61c5a4e09058f0c",
-                "106d68cd681ad915e7534e5d64e5c9b923da2eca316d72a65cc0237f5175bc7d"
+                "a84d0337be5afd59505ab7e081bdf961f9dcd03058dbbd2a989748dd08cf7074",
+                "e5c11605d213181b47d4a794d16872c628f561110a9cf3788c0f9b45363f0554"
             ]
         },
         "32bit": {
             "url": [
-                "https://github.com/win-acme/win-acme/releases/download/v2.2.9.1701/win-acme.v2.2.9.1701.x86.pluggable.zip",
-                "https://github.com/win-acme/win-acme/releases/download/v2.2.9.1701/plugin.validation.dns.route53.v2.2.9.1701.zip"
+                "https://github.com/win-acme/win-acme/releases/download/v2.4.2/win-acme.v2.4.2.2566.x86.pluggable.zip",
+                "https://github.com/win-acme/win-acme/releases/download/v2.4.2/plugin.validation.dns.route53.v2.4.2.2566.zip"
             ],
             "hash": [
-                "5d9159c0c47db815534ebaa6d0252eb6e81d4d574549e6bb8a50a4f7a9319d30",
-                "106d68cd681ad915e7534e5d64e5c9b923da2eca316d72a65cc0237f5175bc7d"
+                "b3f692d555edf25752114ba2c0a5bdd79b65ad94b9ea09121027e7f2433daf8f",
+                "e5c11605d213181b47d4a794d16872c628f561110a9cf3788c0f9b45363f0554"
             ]
         }
     },
