@@ -1,18 +1,18 @@
 {
-    "version": "26.03.2",
+    "version": "26.12.0",
     "description": "Cross platform utilities useful for configuring features and assessing health on SATA, SAS, NVMe, and USB storage devices",
     "homepage": "https://github.com/Seagate/openSeaChest",
     "license": "MPL-2.0",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/Seagate/openSeaChest/releases/download/v26.03.2/openSeaChest-v26.03.2-win-x86.zip",
-            "hash": "6d24fed34c7c74840829d66649a3a6883264317976df1756c8a9c70b5b7f80e0",
-            "extract_dir": "openSeaChest-v26.03.2-win-x86"
+            "url": "https://github.com/Seagate/openSeaChest/releases/download/v26.12.0/openSeaChest-v26.12.0-win-x86.zip",
+            "hash": "d471870076bff8bfd0f851b4245548ad4497d3c5ccaefd9ee564358c73a0021c",
+            "extract_dir": "openSeaChest-v26.12.0-win-x86"
         },
         "64bit": {
-            "url": "https://github.com/Seagate/openSeaChest/releases/download/v26.03.2/openSeaChest-v26.03.2-win-x64.zip",
-            "hash": "cd67a4061920c44cdc24bebe9befcdb0deb342dd4eec701f201e3231c0e35e85",
-            "extract_dir": "openSeaChest-v26.03.2-win-x64"
+            "url": "https://github.com/Seagate/openSeaChest/releases/download/v26.12.0/openSeaChest-v26.12.0-win-x64.zip",
+            "hash": "b35f854308778af012946bcf883f33a6d562d31154e08aa27de2fa2c80e34610",
+            "extract_dir": "openSeaChest-v26.12.0-win-x64"
         }
     },
     "bin": [
